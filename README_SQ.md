@@ -10,7 +10,7 @@ Gjuhët: [English](README.md) · [Български](README_BG.md) · [Françai
 
 Ky paketë është kandidate për publikim, jo implementim i certifikuar.
 
-## Principles
+## Parimet
 
 Shih [parimet](PRINCIPLES_SQ.md). Në shkurt:
 
@@ -23,17 +23,17 @@ Shih [parimet](PRINCIPLES_SQ.md). Në shkurt:
 - **Aksesueshmëri universale.** Mbahet së bashku me [UII](https://github.com/nikiminchev/universal-interaction-interoperability) — pavarësi nga OS-i, mjedisi grafik, pajisjet, aftësitë ndijore, vendndodhja dhe protokollet.
 - **Bllokimi i aplikacioneve.** Aplikacionet mund të bllokohen dhe të zhbllokohen; rregulli është rreptësisht shtues dhe nuk anolon asnjë rregull tjetër. Si parazgjedhje kjo ndodh në bisedë dhe kalon nëpër portën e verifikimit të AI-OS si çdo propozim tjetër.
 
-## Related projects
+## Projekte të lidhura
 
 - [AI-OS](https://github.com/nikiminchev/AI-OS) — sistemi operativ me IA për të cilin ky projekti siguron ndërfaqen.
 - [UII — ndërveprim dhe ndëroperabilitet universal](https://github.com/nikiminchev/universal-interaction-interoperability) — projekt i lidhur e i pavarur mbi ndërveprim universal, të aksesueshëm, të sigurt dhe tolerant ndaj gabimeve.
 
-## Authorship
+## Autorësia
 
 Autor dhe nismëtar i projektit: Nikolay Marinov Minchev.
 Zhvilluar me ndihmën e Vibe (Mistral AI, GLM). Shih [AUTHORS.md](AUTHORS.md).
 
-## Licensing and rights
+## Licencimi dhe të drejtat
 
 Dokumentacioni: CC BY-SA 4.0. I dedikuar Bashkimit Evropian — © Bashkimi Evropian (2026), me atribim të detyrueshëm. Shih [LICENSE.md](LICENSE.md).
 
