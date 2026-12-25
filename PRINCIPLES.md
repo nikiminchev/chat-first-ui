@@ -1,6 +1,6 @@
 # Principles — Chat-first UI
 
-Version 0.1.0 — 25 December 2026. A publication candidate; each principle below carries its origin and is open to independent refutation.
+Version 0.2.0 — 25 December 2026. A publication candidate; each principle below carries its origin and is open to independent refutation.
 
 ## 1. Chat-first, not UI-first
 
@@ -43,6 +43,21 @@ Semantics:
 - Ambiguity = action denied (fail-closed), as everywhere in AI-OS.
 
 Open questions: per-app unlock conditions; interaction of lock states with the verification gate and with degraded mode.
+
+## 9. Workplace locking
+
+If the UI has workplaces (persistent task contexts), specific workplaces can be locked — individually or several at once. The rule is strictly additive: it cancels no other rule of AI-OS or Chat-first UI (verification gate, values layer pass-through, egress gate, fail-closed semantics all remain in force; a locked workplace is not an exempted one).
+
+Semantics:
+
+- **Primary purpose: protection from change.** A locked workplace refuses modification; its state is snapshotted into the AI-OS hash-chained artifact store, so a lock is a verifiable freeze, not a promise.
+- **Secondary purpose: exclusive access.** A locked workplace can also mean one operator at a time; both meanings stand, protection from change is the primary one.
+- **Inheritance flows downward only:** locking an application locks all workplaces inside it; locking a workplace does not lock the application (proposed default, refutable).
+- Locking/unlocking happens in chat by default (per principle 1); a graphical control is built only if chat cannot handle it.
+- A chat command to lock or unlock is a proposal like any other and passes the AI-OS verification gate.
+- Ambiguity = action denied (fail-closed), as everywhere in AI-OS.
+
+Open questions: lock granularity below the workplace; unlock conditions per workplace; interaction of workplace lock states with the verification gate and with degraded mode.
 
 ## Relationship to AI-OS
 
