@@ -1,0 +1,41 @@
+# Chat-first UI — v0.1.0
+
+25 декабря 2026 г. | Основополагающий пакет документов | © Европейский Союз (2026)
+
+**Chat-first UI** — это проект пользовательского интерфейса для [AI-OS](https://github.com/nikiminchev/AI-OS) — отдельного проекта, разработанного в рамках той же архитектуры и по тем же правилам, но независимого: одна открытая спецификация, конкурирующие реализации (принцип ARM), включая независимые реализации интерфейсов.
+
+Руководящий принцип — **Chat-first, not UI-first**: если ИИ может выполнить задачу в чате, дополнительный интерфейс не нужен. Основным интерфейсом является диалог; графический интерфейс создаётся только для того, что чат не может обработать.
+Этот пакет является кандидатом на публикацию, а не сертифицированной реализацией.
+
+## Принципы
+
+См. [principles](PRINCIPLES.md). Вкратце:
+
+- **Chat-first, not UI-first.** Диалог — основной интерфейс.
+- **Один экран — одна задача.** Потребность → результат → выбор, а не каталог всего подряд.
+- **Постепенное раскрытие.** Простейший путь по умолчанию и доступен; всё остальное открывается по запросу.
+- **Слои, а не унификация.** Пользовательский слой, слой интегратора, слой реализатора.
+- **Бюрократия добавления.** Новая функция должна быть discoverable без обучения.
+- **UX — это реализация, а не стандарт.** Спецификация определяет, что пользователь должен уметь делать; реализации конкурируют в том, как это выглядит.
+- **Универсальная доступность.** Реализуется совместно с [UII](https://github.com/nikiminchev/universal-interaction-interoperability) — независимость от ОС, графической среды, устройств, сенсорных возможностей, местоположения и протоколов.
+- **Блокировка приложений.** Приложения могут быть заблокированы и разблокированы; правило строго аддитивно и не отменяет другие. По умолчанию это происходит в чате и проходит проверку AI-OS как любое другое предложение.
+
+## Родственные проекты
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — операционная система ИИ, для которой этот проект предоставляет интерфейс.
+- [UII — Universal Interaction Interoperability](https://github.com/nikiminchev/universal-interaction-interoperability) — родственный независимый проект по универсальному, доступному, безопасному и устойчивому к ошибкам взаимодействию.
+
+## Авторство
+
+Автор и инициатор проекта: Николай Маринов Минчев.
+Разработан при содействии Vibe (Mistral AI, GLM). См. [AUTHORS.md](AUTHORS.md).
+
+## Лицензирование и права
+
+Документация: CC BY-SA 4.0. Посвящается Европейскому Союзу — © Европейский Союз (2026), с обязательным указанием авторства. См. [LICENSE.md](LICENSE.md).
+
+Языки: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · [Nederlands](README_NL.md) · [Gaeilge](README_GA.md) · [Malti](README_MT.md) · [العربية](README_AR.md) · [Türkçe](README_TR.md) · [Kurdî](README_KU.md) · [עברית](README_HE.md) · [Українська](README_UK.md) · [ქართული](README_KA.md) · [Հայերեն](README_HY.md) · [Македонски](README_MK.md) · [Shqip](README_SQ.md) · [Català](README_CA.md) · [Galego](README_GL.md) · [Euskara](README_EU.md) · [Lëtzebuergesch](README_LB.md) · [Cymraeg](README_CY.md) · [Gàidhlig](README_GD.md) · [Rumantsch](README_RM.md) · [Íslenska](README_IS.md) · [Norsk](README_NO.md) · [Føroyskt](README_FO.md) · [Русский](README_RU.md) · [Беларуская](README_BE.md) · [Српски](README_SR.md) · [Bosanski](README_BS.md) · [Црногорски](README_ME.md) · [Romani](README_ROM.md) · [ייִדיש](README_YI.md) · [Русински](README_RUE.md) · [Occitan](README_OC.md) · [Brezhoneg](README_BR.md) · [Corsu](README_CO.md) · [Sardu](README_SC.md) · [Sicilianu](README_SCN.md) · [Furlan](README_FUR.md) · [Ladin](README_LAD.md) · [Plattdüütsch](README_NDS.md) · [Hornjoserbšćina](README_HSB.md) · [Frysk](README_FY.md) · [Asturianu](README_AST.md) · [Mirandés](README_MWL.md) · [Elsässisch](README_ALS.md) · [Scots](README_SCO.md) · [Davvisámegiella](README_SE.md) · [Armãneashti](README_RUP.md)
+
+История изменений: [CHANGELOG.md](CHANGELOG.md).
+
+**Если не я, то кто? Если не сегодня, то когда?**
