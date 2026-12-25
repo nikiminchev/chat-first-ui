@@ -36,3 +36,5 @@ Awtur u inizjatur tal-proġett: Nikolay Marinov Minchev.
 ## Liċenzji u drittijiet
 
 Dokumentazzjoni: CC BY-SA 4.0. Ddedikat lill-Unjoni Ewropea — © l-Unjoni Ewropea (2026), bl-attribuzzjoni tal-awtur obbligatorja. Ara [LICENSE.md](LICENSE.md).
+
+**Jekk jienx, min? Jekk illumx, meta?**

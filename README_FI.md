@@ -36,3 +36,5 @@ Kehitetty Viben (Mistral AI, GLM) avustuksella. Katso [AUTHORS.md](AUTHORS.md).
 ## Lisenssit ja oikeudet
 
 Dokumentaatio: CC BY-SA 4.0. Omistettu Euroopan unionille — © Euroopan unioni (2026), maininta tekijästä pakollinen. Katso [LICENSE.md](LICENSE.md).
+
+**Jos ei minä, niin kuka? Jos ei tänään, niin milloin?**

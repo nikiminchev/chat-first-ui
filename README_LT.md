@@ -36,3 +36,5 @@ Sukurta su Vibe (Mistral AI, GLM) pagalba. Žr. [AUTHORS.md](AUTHORS.md).
 ## Licencijos ir teisės
 
 Dokumentacija: CC BY-SA 4.0. Skirta Europos Sąjungai — © Europos Sąjunga (2026), privaloma nurodyti autorių. Žr. [LICENSE.md](LICENSE.md).
+
+**Jei ne aš, tai kas? Jei ne šiandien, tai kada?**

@@ -36,3 +36,5 @@ A Vibe (Mistral AI, GLM) közreműködésével fejlesztve. Lásd [AUTHORS.md](AU
 ## Licencek és jogok
 
 Dokumentáció: CC BY-SA 4.0. Az Európai Uniónak ajánlva — © Európai Unió (2026), a szerző megnevezése kötelező. Lásd [LICENSE.md](LICENSE.md).
+
+**Ha nem én, ki? Ha nem ma, mikor?**

@@ -36,3 +36,5 @@ Desenvolvido com a assistência do Vibe (Mistral AI, GLM). Ver [AUTHORS.md](AUTH
 ## Licenças e direitos
 
 Documentação: CC BY-SA 4.0. Dedicado à União Europeia — © União Europeia (2026), atribuição exigida. Ver [LICENSE.md](LICENSE.md).
+
+**Se não eu, quem? Se não hoje, quando?**

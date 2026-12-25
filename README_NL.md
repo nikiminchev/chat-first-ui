@@ -36,3 +36,5 @@ Ontwikkeld met assistentie van Vibe (Mistral AI, GLM). Zie [AUTHORS.md](AUTHORS.
 ## Licentie en rechten
 
 Documentatie: CC BY-SA 4.0. Opgedragen aan de Europese Unie — © Europese Unie (2026), naamsvermelding vereist. Zie [LICENSE.md](LICENSE.md).
+
+**Als ik het niet doe, wie dan? Als het niet vandaag is, wanneer dan?**

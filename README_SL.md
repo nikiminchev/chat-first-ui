@@ -36,3 +36,5 @@ Razvito s pomočjo Vibe (Mistral AI, GLM). Glej [AUTHORS.md](AUTHORS.md).
 ## Licence in pravice
 
 Dokumentacija: CC BY-SA 4.0. Posvečeno Evropski uniji — © Evropska unija (2026), navedba avtorja obvezna. Glej [LICENSE.md](LICENSE.md).
+
+**Če ne jaz, kdo? Če ne danes, kdaj?**

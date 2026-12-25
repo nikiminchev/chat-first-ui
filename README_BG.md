@@ -5,7 +5,6 @@
 **Chat-first UI** е проектът за потребителски интерфейс на [AI-OS](https://github.com/nikiminchev/AI-OS) — отделен проект, разработван при същата архитектура и правила, но независим: една отворена спецификация, конкуриращи се имплементации (принципът ARM), включително независими имплементации на интерфейса.
 
 Ръководният му принцип е **„Chat-first, not UI-first"** (първо разговорът, не интерфейсът): ако ИИ може да го достави в разговора, никой друг интерфейс не е нужен. Основният интерфейс е разговорът; графичен интерфейс се строи само за това, което разговорът не може да поеме.
-Езици: [English](README.md) · Български · [Français](README_FR.md) · [Deutsch](README_DE.md)
 
 Този пакет е кандидат за публикуване, а не сертифицирана имплементация.
 
@@ -36,4 +35,8 @@
 
 Документация: CC BY-SA 4.0. Посветено на Европейския съюз — © Европейски съюз (2026), с задължително посочване на автора. Виж [LICENSE.md](LICENSE.md).
 
-Английска версия: [README.md](README.md). История на промените: [CHANGELOG.md](CHANGELOG.md).
+Езици: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · [Nederlands](README_NL.md) · [Gaeilge](README_GA.md) · [Malti](README_MT.md)
+
+История на промените: [CHANGELOG.md](CHANGELOG.md).
+
+**Ако не аз, то кой? Ако не днес, то кога?**

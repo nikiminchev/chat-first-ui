@@ -36,3 +36,5 @@ Forbartha le cúnamh Vibe (Mistral AI, GLM). Féach [AUTHORS.md](AUTHORS.md).
 ## Ceadúnais agus cearta
 
 Doiciméadú: CC BY-SA 4.0. Tiomnaithe don Aontas Eorpach — © an tAontas Eorpach (2026), le hainmniú an údair de dhíth. Féach [LICENSE.md](LICENSE.md).
+
+**Mura mise, cé? Mura inniu, cathain?**

@@ -36,3 +36,5 @@ Dezvoltat cu asistența Vibe (Mistral AI, GLM). Vezi [AUTHORS.md](AUTHORS.md).
 ## Licențe și drepturi
 
 Documentație: CC BY-SA 4.0. Dedicat Uniunii Europene — © Uniunea Europeană (2026), atribuirea necesară. Vezi [LICENSE.md](LICENSE.md).
+
+**Dacă nu eu, atunci cine? Dacă nu azi, atunci când?**

@@ -36,3 +36,5 @@ Izstrādāts ar Vibe (Mistral AI, GLM) palīdzību. Skatiet [AUTHORS.md](AUTHORS
 ## Licences un tiesības
 
 Dokumentācija: CC BY-SA 4.0. Veltīts Eiropas Savienībai — © Eiropas Savienība (2026), ar obligātu atsauci uz autoru. Skatiet [LICENSE.md](LICENSE.md).
+
+**Ja ne es, tad kas? Ja ne šodien, tad kad?**

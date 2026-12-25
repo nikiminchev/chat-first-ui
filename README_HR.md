@@ -36,3 +36,5 @@ Razvijeno uz pomoć Vibe (Mistral AI, GLM). Vidi [AUTHORS.md](AUTHORS.md).
 ## Licence i prava
 
 Dokumentacija: CC BY-SA 4.0. Posvećeno Europskoj uniji — © Europska unija (2026), uz obvezno navođenje autora. Vidi [LICENSE.md](LICENSE.md).
+
+**Ako ne ja, tko? Ako ne danas, kada?**

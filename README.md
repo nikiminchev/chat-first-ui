@@ -36,4 +36,8 @@ Developed with the assistance of Vibe (Mistral AI, GLM). See [AUTHORS.md](AUTHOR
 
 Documentation: CC BY-SA 4.0. Dedicated to the European Union — © European Union (2026), with attribution required. See [LICENSE.md](LICENSE.md).
 
-Bulgarian version: [README_BG.md](README_BG.md). Change history: [CHANGELOG.md](CHANGELOG.md).
+Languages: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · [Nederlands](README_NL.md) · [Gaeilge](README_GA.md) · [Malti](README_MT.md)
+
+Change history: [CHANGELOG.md](CHANGELOG.md).
+
+**If not me, who? If not today, when?**

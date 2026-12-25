@@ -36,3 +36,5 @@ Udviklet med bistand fra Vibe (Mistral AI, GLM). Se [AUTHORS.md](AUTHORS.md).
 ## Licens og rettigheder
 
 Dokumentation: CC BY-SA 4.0. Dedikeret til Den Europæiske Union — © Den Europæiske Union (2026), kildeangivelse påkrævet. Se [LICENSE.md](LICENSE.md).
+
+**Hvis ikke jeg, hvem? Hvis ikke i dag, hvornår?**

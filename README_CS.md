@@ -36,3 +36,5 @@ Vyvinuto s asistencí Vibe (Mistral AI, GLM). Viz [AUTHORS.md](AUTHORS.md).
 ## Licencování a práva
 
 Dokumentace: CC BY-SA 4.0. Věnováno Evropské unii — © Evropská unie (2026), s požadovaným uvedením autora. Viz [LICENSE.md](LICENSE.md).
+
+**Pokud ne já, kdo? Pokud ne dnes, kdy?**

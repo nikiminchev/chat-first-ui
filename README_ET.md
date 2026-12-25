@@ -36,3 +36,5 @@ Arendatud Vibe (Mistral AI, GLM) abil. Vaata [AUTHORS.md](AUTHORS.md).
 ## Litsentsid ja õigused
 
 Dokumentatsioon: CC BY-SA 4.0. Pühendatud Euroopa Liidule — © Euroopa Liit (2026), autorile viitamine kohustuslik. Vaata [LICENSE.md](LICENSE.md).
+
+**Kui mitte mina, siis kes? Kui mitte täna, siis millal?**
