@@ -1,0 +1,41 @@
+# Chat-first UI — v0.1.0
+
+2026ko abenduaren 25a | Dokumentu sortzaile multzoa | © Europako Batasuna (2026)
+
+**Chat-first UI** [AI-OS](https://github.com/nikiminchev/AI-OS) proiektuaren erabiltzaile-interfaze proiektua da — proiektu banandua, berdinak diren arkitektura eta arauen pean garatua, baina independentea: espezifikazio ireki bakarra, inplementazio independenteak barne (ARM printzipioa), eta baita UI inplementazio independenteak ere.
+
+Bere gidaritza-printzipioa **Txat lehena, ez UI lehena** da: AIk txatean emateko gai bada, ez da beste UIrik behar. Interfaze nagusia elkarrizketa da; interfaze grafikoa txatean ezin dena kudeatzeko soilik eraikitzen da.
+Pakete honek argitaratzeko hautagaia da, ez inplementazio ziurtatua.
+
+## Printzipioak
+
+Ikus [printzipioak](PRINCIPLES.md). Labur:
+
+- **Txat lehena, ez UI lehena.** Elkarrizketa da interfaze nagusia.
+- **Pantaila bakarra, zeregin bakarra.** Beharra → emaitzak → aukera, guztiaren katalogo bat izan gabe.
+- **Agerpen progresiboa.** Bide sinpleena lehenetsia eta ikusgai dago; gainontzekoa eskaeran irekitzen da.
+- **Geruzak, uniformetasunaren ordez.** Erabiltzaile geruza, integratzaile geruza, inplementatzaile geruza.
+- **Gehikuntzaren burokrazia.** Ezaugarri berri batek prestakuntzarik gabe aurkitu behar da.
+- **UX inplementazioa da, estandarra ez.** Espezifikazioak zehazten du erabiltzaileak zer egin behar duen; inplementazioek lehiatzen dute nola itxuratzen den.
+- **Iraunkortasun unibertsala.** [UIIrekin](https://github.com/nikiminchev/universal-interaction-interoperability) batera eramana — OSarekiko, ingurune grafikoarekiko, gailuarekiko, gaitasun sentsorialarekiko, kokapenarekiko eta protokoloarekiko independentzia.
+- **Aplikazioen blokeoa.** Aplikazioak blokeatu eta desblokeatu daitezke; araua gehikuntza hutsa da eta beste araurik ez du deuseztatzen. Lehenetsita txatean gertatzen da, eta AI-OSaren ate berrikusketatik pasatzen da beste proposamen bat bezala.
+
+## Proiektu lotuak
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — proiektu honek UI ematen dion AI sistema eragilea.
+- [UII — Elkarrekiko Interakzio Unibertsala](https://github.com/nikiminchev/universal-interaction-interoperability) — lotutako proiektu independentea, unibertsala, irisgarria, segurua eta akats-tolerantea den interakzioan.
+
+## Jatorria
+
+Egilea eta proiektuaren sortzailea: Nikolay Marinov Minchev.
+Vibek (Mistral AI, GLM) lagunduta garatua. Ikus [AUTHORS.md](AUTHORS.md).
+
+## Lizenziatze eta eskubideak
+
+Dokumentazioa: CC BY-SA 4.0. Europako Batasunari eskainia — © Europako Batasuna (2026), aitortza eskatuz. Ikus [LICENSE.md](LICENSE.md).
+
+Hizkuntzak: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · [Nederlands](README_NL.md) · [Gaeilge](README_GA.md) · [Malti](README_MT.md) · [العربية](README_AR.md) · [Türkçe](README_TR.md) · [Kurdî](README_KU.md) · [עברית](README_HE.md) · [Українська](README_UK.md) · [ქართული](README_KA.md) · [Հայերեն](README_HY.md) · [Македонски](README_MK.md) · [Shqip](README_SQ.md) · [Català](README_CA.md) · [Galego](README_GL.md) · [Euskara](README_EU.md) · [Lëtzebuergesch](README_LB.md) · [Cymraeg](README_CY.md) · [Gàidhlig](README_GD.md) · [Rumantsch](README_RM.md) · [Íslenska](README_IS.md) · [Norsk](README_NO.md) · [Føroyskt](README_FO.md) · [Русский](README_RU.md) · [Беларуская](README_BE.md) · [Српски](README_SR.md) · [Bosanski](README_BS.md) · [Црногорски](README_ME.md) · [Romani](README_ROM.md) · [ייִדיש](README_YI.md) · [Русински](README_RUE.md) · [Occitan](README_OC.md) · [Brezhoneg](README_BR.md) · [Corsu](README_CO.md) · [Sardu](README_SC.md) · [Sicilianu](README_SCN.md) · [Furlan](README_FUR.md) · [Ladin](README_LAD.md) · [Plattdüütsch](README_NDS.md) · [Hornjoserbšćina](README_HSB.md) · [Frysk](README_FY.md) · [Asturianu](README_AST.md) · [Mirandés](README_MWL.md) · [Elsässisch](README_ALS.md) · [Scots](README_SCO.md) · [Davvisámegiella](README_SE.md) · [Armãneashti](README_RUP.md)
+
+Aldaketen historia: [CHANGELOG.md](CHANGELOG.md).
+
+**Nork ez balu, nork? Gaur ez balitz, noiz?**
