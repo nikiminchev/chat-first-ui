@@ -57,6 +57,8 @@ Semantics:
 - A chat command to lock or unlock is a proposal like any other and passes the AI-OS verification gate.
 - Ambiguity = action denied (fail-closed), as everywhere in AI-OS.
 
+Locks bind to artifacts, not to pixels. A visual element is a rendering, not a substance: what can be locked is anything with identity and verifiability — an artifact in the hash-chained store. A user saying „lock this" in chat is translated by the UI to the artifact currently rendered behind it; the need is covered by workplace/artifact locking, and no separate visual-element-locking rule is added (per the bureaucracy of addition). UI configuration the user wants preserved is likewise snapshotted as an artifact and enters the same store. Interface chrome (buttons, panels, layout) is implementation, not standard (principle 6), and is never a lock target of the specification.
+
 Open questions: lock granularity below the workplace; unlock conditions per workplace; interaction of workplace lock states with the verification gate and with degraded mode.
 
 ## Relationship to AI-OS

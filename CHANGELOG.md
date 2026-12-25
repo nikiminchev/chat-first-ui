@@ -18,3 +18,4 @@ Status: publication candidate; no implementation claimed.
 - Primary purpose: protection from change — a locked workplace refuses modification, its state snapshotted into the AI-OS hash-chained artifact store (lock = verifiable freeze). Secondary purpose: exclusive access (one operator at a time). Both stand; protection from change is primary (decision of Nikolay Minchev, 2026-12-25).
 - Inheritance downward only: a locked application locks its workplaces; a locked workplace does not lock the application (proposed default, refutable).
 - Lock/unlock in chat by default, through the AI-OS verification gate; ambiguity = action denied.
+- Clarification recorded: locks bind to artifacts, not to pixels. „Lock this" in chat is translated to the artifact currently rendered; UI configuration snapshots enter the same store; interface chrome is never a lock target of the specification (no separate visual-element-locking rule; per the bureaucracy of addition).
