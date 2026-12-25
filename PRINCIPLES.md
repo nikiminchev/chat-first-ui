@@ -1,5 +1,7 @@
 # Principles — Chat-first UI
 
+Languages: [English](PRINCIPLES.md) · [Български](PRINCIPLES_BG.md) · [Français](PRINCIPLES_FR.md) · [Deutsch](PRINCIPLES_DE.md) · [Español](PRINCIPLES_ES.md) · [Italiano](PRINCIPLES_IT.md) · [Português](PRINCIPLES_PT.md) · [Polski](PRINCIPLES_PL.md) · [Română](PRINCIPLES_RO.md) · [čeština](PRINCIPLES_CS.md) · [Slovenčina](PRINCIPLES_SK.md) · [Slovenščina](PRINCIPLES_SL.md) · [Hrvatski](PRINCIPLES_HR.md) · [Magyar](PRINCIPLES_HU.md) · [Ελληνικά](PRINCIPLES_EL.md) · [eesti](PRINCIPLES_ET.md) · [latviešu](PRINCIPLES_LV.md) · [lietuvių](PRINCIPLES_LT.md) · [suomi](PRINCIPLES_FI.md) · [svenska](PRINCIPLES_SV.md) · [dansk](PRINCIPLES_DA.md) · [Nederlands](PRINCIPLES_NL.md) · [Gaeilge](PRINCIPLES_GA.md) · [Malti](PRINCIPLES_MT.md)
+
 Version 0.2.0 — 25 December 2026. A publication candidate; each principle below carries its origin and is open to independent refutation.
 
 ## 1. Chat-first, not UI-first
@@ -56,8 +58,7 @@ Semantics:
 - Locking/unlocking happens in chat by default (per principle 1); a graphical control is built only if chat cannot handle it.
 - A chat command to lock or unlock is a proposal like any other and passes the AI-OS verification gate.
 - Ambiguity = action denied (fail-closed), as everywhere in AI-OS.
-
-Locks bind to artifacts, not to pixels. A visual element is a rendering, not a substance: what can be locked is anything with identity and verifiability — an artifact in the hash-chained store. A user saying „lock this" in chat is translated by the UI to the artifact currently rendered behind it; the need is covered by workplace/artifact locking, and no separate visual-element-locking rule is added (per the bureaucracy of addition). UI configuration the user wants preserved is likewise snapshotted as an artifact and enters the same store. Interface chrome (buttons, panels, layout) is implementation, not standard (principle 6), and is never a lock target of the specification.
+- Locks bind to artifacts, not to pixels. A visual element is a rendering, not a substance: what can be locked is anything with identity and verifiability — an artifact in the hash-chained store. A user saying „lock this" in chat is translated by the UI to the artifact currently rendered behind it; the need is covered by workplace/artifact locking, and no separate visual-element-locking rule is added (per the bureaucracy of addition). UI configuration the user wants preserved is likewise snapshotted as an artifact and enters the same store. Interface chrome (buttons, panels, layout) is implementation, not standard (principle 6), and is never a lock target of the specification.
 
 Open questions: lock granularity below the workplace; unlock conditions per workplace; interaction of workplace lock states with the verification gate and with degraded mode.
 
