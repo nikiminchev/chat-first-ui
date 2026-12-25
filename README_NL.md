@@ -1,0 +1,38 @@
+# Chat-first UI — v0.1.0
+
+25 december 2026 | Oprichtende documentenset | © Europese Unie (2026)
+
+**Chat-first UI** is het gebruikersinterfaceproject van [AI-OS](https://github.com/nikiminchev/AI-OS) — een apart project, ontwikkeld volgens dezelfde architectuur en regels, maar onafhankelijk: één open specificatie, concurrerende implementaties (het ARM-principe), waaronder onafhankelijke UI-implementaties.
+
+Het leidende principe is **„Chat-first, not UI-first"**: als de AI het in het gesprek kan leveren, is geen andere interface nodig. De primaire interface is het gesprek; een grafische interface wordt alleen gebouwd voor wat het gesprek niet aankan.
+
+Dit pakket is een publicatiekandidaat, geen gecertificeerde implementatie.
+
+Talen: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · Nederlands · [Gaeilge](README_GA.md) · [Malti](README_MT.md)
+
+## Principes
+
+Zie [principes](PRINCIPLES.md). Kort:
+
+- **Chat-first, not UI-first.** Het gesprek is de primaire interface.
+- **Eén scherm, één taak.** Behoefte → resultaten → keuze, geen catalogus van alles.
+- **Progressieve ontsluiting.** Het eenvoudigste pad is standaard en zichtbaar; al het opent op verzoek.
+- **Lagen, geen uniformiteit.** Gebruikerslaag, integratielaag, implementatielaag.
+- **Bureaucratie van toevoegen.** Een nieuwe functie moet zonder training vindbaar zijn.
+- **UX is implementatie, geen standaard.** De specificatie bepaalt wat de gebruiker moet kunnen; implementaties concurreren op het uiterlijk.
+- **Universele toegankelijkheid.** Samen met [UII](https://github.com/nikiminchev/universal-interaction-interoperability) — onafhankelijkheid van besturingssysteem, grafische omgeving, apparaten, zintuiglijke vermogens, locatie en protocollen.
+- **Toepassingsvergrendeling.** Toepassingen kunnen worden vergrendeld en ontgrendeld; de regel is strikt additief en heft geen enkele andere regel op. Standaard gebeurt dit in het gesprek en passeert de verificatiepoort van AI-OS zoals elk ander voorstel.
+
+## Gerelateerde projecten
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — het AI-besturingssysteem waarvoor dit project de interface levert.
+- [UII — Universal Interaction Interoperability](https://github.com/nikiminchev/universal-interaction-interoperability) — gerelateerd onafhankelijk project over universele, toegankelijke, veilige en fouttolerante interactie.
+
+## Auteurschap
+
+Auteur en projectinitiator: Nikolay Marinov Minchev.
+Ontwikkeld met assistentie van Vibe (Mistral AI, GLM). Zie [AUTHORS.md](AUTHORS.md).
+
+## Licentie en rechten
+
+Documentatie: CC BY-SA 4.0. Opgedragen aan de Europese Unie — © Europese Unie (2026), naamsvermelding vereist. Zie [LICENSE.md](LICENSE.md).
