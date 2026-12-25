@@ -1,0 +1,49 @@
+# Principles — Chat-first UI
+
+Version 0.1.0 — 25 December 2026. A publication candidate; each principle below carries its origin and is open to independent refutation.
+
+## 1. Chat-first, not UI-first
+
+If the AI can deliver it in chat, no other UI is needed. The primary interface is conversation; a graphical UI is built only for what chat cannot handle. Success check: if in a year the main entry can be described in one natural-language sentence, the principle survived.
+
+## 2. One screen, one task
+
+The user arrives with a need; the UI answers through a need → results → choice flow, not a catalog of everything. Never show "just in case" options.
+
+## 3. Progressive disclosure
+
+The simplest path is default and visible; everything else opens only on demand. Advanced functionality never starts the journey.
+
+## 4. Layers, not uniformity
+
+- User layer: simple choice.
+- Integrator layer: API and configuration.
+- Implementer layer: specification.
+
+## 5. Bureaucracy of addition
+
+A new feature must pass the test "does the user discover it without training?" Features requiring training do not enter the main screen.
+
+## 6. UX is implementation, not standard
+
+Like ARM: the specification defines what the user must be able to do; competing implementations decide how it looks. Competition is the natural selection for good UX. Exit is always open.
+
+## 7. Universal accessibility (with UII)
+
+Carried together with [UII](https://github.com/nikiminchev/universal-interaction-interoperability): independence from operating systems, graphical environments, devices, sensory abilities, physical location and communication protocols. Universality by default, rather than by explicit provision.
+
+## 8. Application locking
+
+Applications can be locked and unlocked. The rule is strictly additive: it cancels no other rule of AI-OS or Chat-first UI (verification gate, values layer pass-through, egress gate, fail-closed semantics all remain in force; a locked application is not an exempted one).
+
+Semantics:
+
+- Locking/unlocking happens in chat by default (per principle 1); a graphical control is built only if chat cannot handle it.
+- A chat command to lock or unlock is a proposal like any other and passes the AI-OS verification gate.
+- Ambiguity = action denied (fail-closed), as everywhere in AI-OS.
+
+Open questions: per-app unlock conditions; interaction of lock states with the verification gate and with degraded mode.
+
+## Relationship to AI-OS
+
+Chat-first UI is a separate project, developed under the same architecture and rules as [AI-OS](https://github.com/nikiminchev/AI-OS), but independent: one open specification, competing implementations, exit always open. Nothing in this document overrides any AI-OS rule.

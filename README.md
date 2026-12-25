@@ -1,0 +1,38 @@
+# Chat-first UI — v0.1.0
+
+25 December 2026 | Founding document set | © European Union (2026)
+
+**Chat-first UI** is the user interface project of [AI-OS](https://github.com/nikiminchev/AI-OS) — a separate project, developed under the same architecture and rules, but independent: one open specification, competing implementations (the ARM principle), including independent UI implementations.
+
+Its guiding principle is **Chat-first, not UI-first**: if the AI can deliver it in chat, no other UI is needed. The primary interface is conversation; a graphical UI is built only for what chat cannot handle.
+
+This package is a publication candidate, not a certified implementation.
+
+## Principles
+
+See [principles](PRINCIPLES.md). In brief:
+
+- **Chat-first, not UI-first.** Conversation is the primary interface.
+- **One screen, one task.** Need → results → choice, not a catalog of everything.
+- **Progressive disclosure.** The simplest path is default and visible; everything else opens on demand.
+- **Layers, not uniformity.** User layer, integrator layer, implementer layer.
+- **Bureaucracy of addition.** A new feature must be discoverable without training.
+- **UX is implementation, not standard.** The spec defines what the user must be able to do; implementations compete on how it looks.
+- **Universal accessibility.** Carried together with [UII](https://github.com/nikiminchev/universal-interaction-interoperability) — independence from OS, graphical environment, devices, sensory abilities, location and protocols.
+- **Application locking.** Applications can be locked and unlocked; the rule is strictly additive and cancels no other rule. By default this happens in chat, and passes the AI-OS verification gate like any other proposal.
+
+## Related projects
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — the AI operating system this project provides the UI for.
+- [UII — Universal Interaction Interoperability](https://github.com/nikiminchev/universal-interaction-interoperability) — related, independent project on universal, accessible, secure, error-tolerant interaction.
+
+## Authorship
+
+Author and project initiator: Nikolay Marinov Minchev.
+Developed with the assistance of Vibe (Mistral AI, GLM). See [AUTHORS.md](AUTHORS.md).
+
+## Licensing and rights
+
+Documentation: CC BY-SA 4.0. Dedicated to the European Union — © European Union (2026), with attribution required. See [LICENSE.md](LICENSE.md).
+
+Bulgarian version: [README_BG.md](README_BG.md). Change history: [CHANGELOG.md](CHANGELOG.md).
