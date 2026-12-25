@@ -5,6 +5,7 @@
 **Chat-first UI** is the user interface project of [AI-OS](https://github.com/nikiminchev/AI-OS) — a separate project, developed under the same architecture and rules, but independent: one open specification, competing implementations (the ARM principle), including independent UI implementations.
 
 Its guiding principle is **Chat-first, not UI-first**: if the AI can deliver it in chat, no other UI is needed. The primary interface is conversation; a graphical UI is built only for what chat cannot handle.
+Languages: English · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md)
 
 This package is a publication candidate, not a certified implementation.
 

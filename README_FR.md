@@ -1,0 +1,38 @@
+# Chat-first UI — v0.1.0
+
+25 décembre 2026 | Documents fondateurs | © Union européenne (2026)
+
+**Chat-first UI** est le projet d'interface utilisateur d'[AI-OS](https://github.com/nikiminchev/AI-OS) — un projet distinct, développé sous la même architecture et les mêmes règles, mais indépendant : une spécification ouverte, des implémentations concurrentes (le principe ARM), y compris des implémentations d'interface indépendantes.
+
+Son principe directeur est **« Chat-first, not UI-first »** : si l'IA peut le livrer dans la conversation, aucune autre interface n'est nécessaire. L'interface primaire est le dialogue ; une interface graphique n'est construite que pour ce que la conversation ne peut pas traiter.
+
+Ce paquet est un candidat à la publication, pas une implémentation certifiée.
+
+Langues : [English](README.md) · [Български](README_BG.md) · Français · [Deutsch](README_DE.md)
+
+## Principes
+
+Voir [principes](PRINCIPLES.md). En bref :
+
+- **Chat-first, not UI-first.** La conversation est l'interface primaire.
+- **Un écran, une tâche.** Besoin → résultats → choix, pas un catalogue de tout.
+- **Divulgation progressive.** Le chemin le plus simple est celui par défaut et visible ; tout le reste s'ouvre à la demande.
+- **Des couches, pas de l'uniformité.** Couche utilisateur, couche intégrateur, couche implémenteur.
+- **Bureaucratie de l'ajout.** Une nouvelle fonctionnalité doit être découvrable sans formation.
+- **L'UX est une implémentation, pas une norme.** La spécification définit ce que l'utilisateur doit pouvoir faire ; les implémentations concourent sur l'apparence.
+- **Accessibilité universelle.** Portée avec [UII](https://github.com/nikiminchev/universal-interaction-interoperability) — indépendance vis-à-vis de l'OS, de l'environnement graphique, des appareils, des capacités sensorielles, du lieu et des protocoles.
+- **Verrouillage des applications.** Les applications peuvent être verrouillées et déverrouillées ; la règle est strictement additive et n'annule aucune autre règle. Par défaut, cela se fait dans la conversation et passe la porte de vérification d'AI-OS comme toute autre proposition.
+
+## Projets liés
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — le système d'exploitation IA dont ce projet fournit l'interface.
+- [UII — Universal Interaction Interoperability](https://github.com/nikiminchev/universal-interaction-interoperability) — projet lié et indépendant sur l'interaction universelle, accessible, sûre et tolérante aux erreurs.
+
+## Authorship / Auteurs
+
+Auteur et initiateur du projet : Nikolay Marinov Minchev.
+Développé avec l'assistance de Vibe (Mistral AI, GLM). Voir [AUTHORS.md](AUTHORS.md).
+
+## Licences et droits
+
+Documentation : CC BY-SA 4.0. Dédié à l'Union européenne — © Union européenne (2026), attribution requise. Voir [LICENSE.md](LICENSE.md).
