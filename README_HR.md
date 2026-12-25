@@ -1,0 +1,38 @@
+# Chat-first UI — v0.1.0
+
+25. prosinca 2026 | Osnivačka dokumentacija | © Europska unija (2026)
+
+**Chat-first UI** je projekt korisničkog sučelja sustava [AI-OS](https://github.com/nikiminchev/AI-OS) — zaseban projekt, razvijan pod istom arhitekturom i pravilima, ali neovisno: jedna otvorena specifikacija, konkurentne implementacije (načelo ARM), uključujući neovisne implementacije sučelja.
+
+Njegovo vodeće načelo je **„Chat-first, not UI-first"**: ako UI (umjetna inteligencija) to može isporučiti u razgovoru, nijedno drugo sučelje nije potrebno. Primarno sučelje jest razgovor; grafičko sučelje gradi se samo za ono što razgovor ne može obraditi.
+
+Ovaj je paket kandidat za objavu, ne certificirana implementacija.
+
+Jezici: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · [Nederlands](README_NL.md) · [Gaeilge](README_GA.md) · [Malti](README_MT.md)
+
+## Načela
+
+Vidi [načela](PRINCIPLES.md). Ukratko:
+
+- **Chat-first, not UI-first.** Razgovor je primarno sučelje.
+- **Jedan ekran, jedan zadatak.** Potreba → rezultati → izbor, ne katalog svega.
+- **Postupno otkrivanje.** Najjednostavniji put je zadani i vidljiv; sve ostalo otvara se na zahtjev.
+- **Slojevi, ne uniformnost.** Korisnički sloj, integratorski sloj, implementacijski sloj.
+- **Birokracija dodavanja.** Nova značajka mora biti otkrivena bez treninga.
+- **UX je implementacija, ne standard.** Specifikacija određuje što korisnik mora moći; implementacije se natječu u izgledu.
+- **Univerzalna pristupačnost.** Zajedno s [UII](https://github.com/nikiminchev/universal-interaction-interoperability) — neovisnost o OS-u, grafičkom okruženju, uređajima, osjetilnim sposobnostima, lokaciji i protokolima.
+- **Zaključavanje aplikacija.** Aplikacije se mogu zaključati i otključati; pravilo je strogo aditivno i ne ukida nijedno drugo pravilo. Prema zadanim postavkama to se događa u razgovoru i prolazi verifikacijska vrata AI-OS-a kao svaki prijedlog.
+
+## Povezani projekti
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — AI operativni sustav kojem ovaj projekt pruža sučelje.
+- [UII — Universal Interaction Interoperability](https://github.com/nikiminchev/universal-interaction-interoperability) — povezani neovisni projekt o univerzalnoj, pristupačnoj, sigurnoj interakciji otpornoj na pogreške.
+
+## Autorstvo
+
+Autor i pokretač projekta: Nikolay Marinov Minchev.
+Razvijeno uz pomoć Vibe (Mistral AI, GLM). Vidi [AUTHORS.md](AUTHORS.md).
+
+## Licence i prava
+
+Dokumentacija: CC BY-SA 4.0. Posvećeno Europskoj uniji — © Europska unija (2026), uz obvezno navođenje autora. Vidi [LICENSE.md](LICENSE.md).

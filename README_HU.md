@@ -1,0 +1,38 @@
+# Chat-first UI — v0.1.0
+
+2026. december 25. | Alapító dokumentumkészlet | © Európai Unió (2026)
+
+A **Chat-first UI** az [AI-OS](https://github.com/nikiminchev/AI-OS) felhasználói felületprojektje — külön projekt, ugyanazon architektúra és szabályok szerint fejlesztve, de függetlenül: egy nyílt specifikáció, versengő implementációk (az ARM-elv), beleértve a független felületimplementációkat.
+
+Vezető elve: **„Chat-first, not UI-first"**: ha a MI a beszélgetésben meg tudja adni, más felület nem szükséges. Az elsődleges felület a beszélgetés; grafikus felület csak arra épül, amit a beszélgetés nem tud kezelni.
+
+Ez a csomag publikációs jelölt, nem tanúsított implementáció.
+
+Nyelvek: [English](README.md) · [Български](README_BG.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Español](README_ES.md) · [Italiano](README_IT.md) · [Português](README_PT.md) · [Polski](README_PL.md) · [Română](README_RO.md) · [čeština](README_CS.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Hrvatski](README_HR.md) · [Magyar](README_HU.md) · [Ελληνικά](README_EL.md) · [eesti](README_ET.md) · [latviešu](README_LV.md) · [lietuvių](README_LT.md) · [suomi](README_FI.md) · [svenska](README_SV.md) · [dansk](README_DA.md) · [Nederlands](README_NL.md) · [Gaeilge](README_GA.md) · [Malti](README_MT.md)
+
+## Alapelvek
+
+Lásd [elvek](PRINCIPLES.md). Röviden:
+
+- **Chat-first, not UI-first.** A beszélgetés az elsődleges felület.
+- **Egy képernyő, egy feladat.** Igény → eredmények → választás, nem minden katalógusa.
+- **Fokozatos feltárás.** A legegyszerűbb út az alapértelmezett és látható; minden más igény szerint nyílik.
+- **Rétegek, nem uniformitás.** Felhasználói réteg, integrátori réteg, implementációs réteg.
+- **Hozzáadás bürokráciája.** Egy új funkciónak képzés nélkül felderíthetőnek kell lennie.
+- **Az UX implementáció, nem szabvány.** A specifikáció meghatározza, mit kell tudnia a felhasználónak; az implementációk a megjelenésben versenyeznek.
+- **Egyetemes hozzáférhetőség.** Együtt a [UII](https://github.com/nikiminchev/universal-interaction-interoperability)-vel — függetlenség az operációs rendszertől, grafikus környezettől, eszközöktől, érzékszervi képességektől, helytől és protokolloktól.
+- **Alkalmazások zárolása.** Az alkalmazások zárolhatók és feloldhatók; a szabály szigorúan additív és nem von vissza semmilyen más szabályt. Alapértelmezés szerint ez a beszélgetésben történik, és az AI-OS ellenőrző kapuján megy át, mint bármely javaslat.
+
+## Kapcsolódó projektek
+
+- [AI-OS](https://github.com/nikiminchev/AI-OS) — az AI operációs rendszer, amelyhez ez a projekt a felületet biztosítja.
+- [UII — Universal Interaction Interoperability](https://github.com/nikiminchev/universal-interaction-interoperability) — kapcsolódó független projekt az egyetemes, hozzáférhető, biztonságos, hibatűrő interakcióról.
+
+## Szerzőség
+
+A projekt szerzője és kezdeményezője: Nikolay Marinov Minchev.
+A Vibe (Mistral AI, GLM) közreműködésével fejlesztve. Lásd [AUTHORS.md](AUTHORS.md).
+
+## Licencek és jogok
+
+Dokumentáció: CC BY-SA 4.0. Az Európai Uniónak ajánlva — © Európai Unió (2026), a szerző megnevezése kötelező. Lásd [LICENSE.md](LICENSE.md).
