@@ -6,7 +6,7 @@ Version 0.2.0 — 25 December 2026. ⵜⴰⵔⴰⵊⵎⵄⵜ ⵏ ⵓⵙⵓⴼⵓ
 
 ## 1. Chat-first, not UI-first
 
-ⵎⴰ ⵉⵣⵎⴻⵔ AI ⴰⴷ ⵜⵜ-ⵉⴳ ⴷⴻⴳ ⵓⴷⵉⵡⴻⵏⵏⵉ, ⵓⵔ ⵉⵍⴲⴲⵇ ⴰⵔⴰ UI ⵏⵏⵉⴹⴻⵏ. ⵓⴷⵉⵡⴻⵏⵏⵉ ⴷ ⴰⴳⵔⵓⴷⴻⵎ ⴰⵎⴻⵣⵡⴰⵔⵓ; UI ⵏ ⵓⴳⴷⵉⵍ ⵢⴻⵜⵜⵡⴰⴱⵏⴰ ⵡⴰⵔ ⵉ ⵡⴰⵢⴻⵏ ⵓⵔ ⵢⵣⵎⵉⵔ ⵓⴷⵉⵡⴻⵏⵏⵉ ⴰⴷ ⵜ-ⵙⴻⵍⴽⴻⵎ. Success check: ⵎⴰ ⴷⴻⴳ ⵓⵙⴻⴳⴳⴰⵙ ⵓⵏⴽⴻⵛ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵢⵣⵎⵉⵔ ⴰⴷ ⵢⴻⵜⵜⵓⵡⴰⵍⵉ ⵙ ⵢⵉⵡⴻⵏ ⵏ ⵜⴼⵢⵉⵔⵜ ⵙ ⵜⵓⵜⵍⴰⵢⵜ ⵜⴰⵎⴰⵍⵍⴰⵢⵜ (natural language), ⴰⵏⵣⴰⵢ-ⴰ ⵢⴻⵣⵎⵉⵔ.
+ⵎⴰ ⵉⵣⵎⴻⵔ AI ⴰⴷ ⵜⵜ-ⵉⴳ ⴷⴻⴳ ⵓⴷⵉⵡⴻⵏⵏⵉ, ⵓⵔ ⵉⵍⴰⵇ ⴰⵔⴰ UI ⵏⵏⵉⴹⴻⵏ. ⵓⴷⵉⵡⴻⵏⵏⵉ ⴷ ⴰⴳⵔⵓⴷⴻⵎ ⴰⵎⴻⵣⵡⴰⵔⵓ; UI ⵏ ⵓⴳⴷⵉⵍ ⵢⴻⵜⵜⵡⴰⴱⵏⴰ ⵡⴰⵔ ⵉ ⵡⴰⵢⴻⵏ ⵓⵔ ⵢⵣⵎⵉⵔ ⵓⴷⵉⵡⴻⵏⵏⵉ ⴰⴷ ⵜ-ⵙⴻⵍⴽⴻⵎ. Success check: ⵎⴰ ⴷⴻⴳ ⵓⵙⴻⴳⴳⴰⵙ ⵓⵏⴽⴻⵛ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵢⵣⵎⵉⵔ ⴰⴷ ⵢⴻⵜⵜⵓⵡⴰⵍⵉ ⵙ ⵢⵉⵡⴻⵏ ⵏ ⵜⴼⵢⵉⵔⵜ ⵙ ⵜⵓⵜⵍⴰⵢⵜ ⵜⴰⵎⴰⵍⵍⴰⵢⵜ (natural language), ⴰⵏⵣⴰⵢ-ⴰ ⵢⴻⵣⵎⵉⵔ.
 
 ## 2. One screen, one task
 
@@ -24,7 +24,7 @@ Version 0.2.0 — 25 December 2026. ⵜⴰⵔⴰⵊⵎⵄⵜ ⵏ ⵓⵙⵓⴼⵓ
 
 ## 5. Bureaucracy of addition
 
-ⵜⵉⵡⵓⵔⵉⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵉⵍⴲⴲⴰⵇ ⴰⴷ ⵜⴻⵣⵣⵔⵉ ⴰⵙⴻⵇⴷⴰⵛ ⵏ "ⵉⵣⵎⵉⵔ-ⴰ ⵓⵙⴻⵇⴷⴰⵛ ⴰⴷ ⵜ-ⵢⴻⵜⵜⴰⵡⵉⵜ ⴰⵔ ⴰⵙⴻⵍⵎⴻⴹ (training)?" ⵜⵉⵡⵓⵔⵉⵢⵉⵏ ⵢⴻⵙⵙⴻⵏⵜ ⴰⵙⴻⵍⵎⴻⴹ ⵓⵔ ⴷⵏⴻⵏⴽⴻⵏⵜ ⴰⵔⴰ ⴷⴻⴳ ⵓⴳⴷⵉⵍ ⴰⵎⴻⵣⵡⴰⵔⵓ.
+ⵜⵉⵡⵓⵔⵉⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵉⵍⴰⵇ ⴰⴷ ⵜⴻⵣⵣⵔⵉ ⴰⵙⴻⵇⴷⴰⵛ ⵏ "ⵉⵣⵎⵉⵔ-ⴰ ⵓⵙⴻⵇⴷⴰⵛ ⴰⴷ ⵜ-ⵢⴻⵜⵜⴰⵡⵉⵜ ⴰⵔ ⴰⵙⴻⵍⵎⴻⴹ (training)?" ⵜⵉⵡⵓⵔⵉⵢⵉⵏ ⵢⴻⵙⵙⴻⵏⵜ ⴰⵙⴻⵍⵎⴻⴹ ⵓⵔ ⴷⵏⴻⵏⴽⴻⵏⵜ ⴰⵔⴰ ⴷⴻⴳ ⵓⴳⴷⵉⵍ ⴰⵎⴻⵣⵡⴰⵔⵓ.
 
 ## 6. UX is implementation, not standard
 
@@ -48,7 +48,7 @@ Open questions: unlock conditions ⵖⴻⴼ ⵢⴰⵍ ⴰⵙⵏⴰⵙ; ⴰⵎⴽ
 
 ## 9. Workplace locking
 
-ⵎⴰ ⵉⵍⴲⴲⴰⵇ ⵢⴻⵙ-ⵉ UI ⵏ workplaces (persistent task contexts), ⵢⴰⵍ ⵡⴰⵏ ⵏ workplaces ⵣⵎⵔⴻⵏ ⴰⴷ ⵢⴻⵜⵜⵡⴰⵙⴻⴽⴽⴻⵔ — ⵢⵉⵡⴻⵏ ⵙ ⵢⵉⵎⴰⵏ-ⵉⵙ ⵏⴻⵖ ⴰⵟⴰⵙ ⵉ ⵜⴽⴽⵓⴷⵉ. ⴰⵍⵓⴳⴻⵏ-ⴰ ⵉⵜⵜⴻⵎⵣⵉ ⴽⴰⵏ (strictly additive): ⵓⵔ ⵉⵙⴼⴰⵙⵉ ⴰⵍⵓⴳⴻⵏ ⵏⵏⵉⴹⴻⵏ ⵏ AI-OS ⵏⴻⵖ ⵏ Chat-first UI (verification gate, values layer pass-through, egress gate, fail-closed semantics ⴽⵓⵍⵍⵓ ⵇⵇⵉⵎⴻⵏ ⴷⴻⴳ ⵜⴻⵎⵣⵎⵉ; workplace ⵢⴻⵜⵜⵡⴰⵙⴻⴽⴽⴻⵔ ⵓⵔ ⵏⴻⵜⵜⴰ ⵙ ⵡⴰⵢⴻⵏ ⵢⴻⴼⴼⵖⴻⵏ ⵙⴻⴳ ⵢⵉⵍⵓⴳⴰⵏ).
+ⵎⴰ ⵉⵍⴰⵇ ⵢⴻⵙ-ⵉ UI ⵏ workplaces (persistent task contexts), ⵢⴰⵍ ⵡⴰⵏ ⵏ workplaces ⵣⵎⵔⴻⵏ ⴰⴷ ⵢⴻⵜⵜⵡⴰⵙⴻⴽⴽⴻⵔ — ⵢⵉⵡⴻⵏ ⵙ ⵢⵉⵎⴰⵏ-ⵉⵙ ⵏⴻⵖ ⴰⵟⴰⵙ ⵉ ⵜⴽⴽⵓⴷⵉ. ⴰⵍⵓⴳⴻⵏ-ⴰ ⵉⵜⵜⴻⵎⵣⵉ ⴽⴰⵏ (strictly additive): ⵓⵔ ⵉⵙⴼⴰⵙⵉ ⴰⵍⵓⴳⴻⵏ ⵏⵏⵉⴹⴻⵏ ⵏ AI-OS ⵏⴻⵖ ⵏ Chat-first UI (verification gate, values layer pass-through, egress gate, fail-closed semantics ⴽⵓⵍⵍⵓ ⵇⵇⵉⵎⴻⵏ ⴷⴻⴳ ⵜⴻⵎⵣⵎⵉ; workplace ⵢⴻⵜⵜⵡⴰⵙⴻⴽⴽⴻⵔ ⵓⵔ ⵏⴻⵜⵜⴰ ⵙ ⵡⴰⵢⴻⵏ ⵢⴻⴼⴼⵖⴻⵏ ⵙⴻⴳ ⵢⵉⵍⵓⴳⴰⵏ).
 
 Semantics:
 
