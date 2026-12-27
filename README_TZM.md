@@ -1,3 +1,5 @@
+> **Draft translation — not final.** This translation is incomplete and not yet reviewed; it may contain untranslated passages (English or French) and errors. The authoritative version is the [English original](README.md).
+
 # Chat-first UI — v0.1.0
 
 25 December 2026 | ⵜⴰⵔⴰⵊⵎⵄⵜ ⵏ ⵢⵉⵙⴻⵎⵍⵉⵢⴻⵏ ⵏ ⵓⵙⴱⴷⵓ (founding document set) | © European Union (2026)
@@ -12,7 +14,7 @@
 ⵥⴻⵔ [ⵉⵏⵣⴰⵢⴻⵏ](PRINCIPLES.md). ⵙ ⵜⴰⵖⵣⴰⴹⵉⵎⵜ (in brief):
 
 - **Chat-first, not UI-first.** ⵓⴷⵉⵡⴻⵏⵏⵉ ⴷ ⴰⴳⵔⵓⴷⴻⵎ ⴰⵎⴻⵣⵡⴰⵔⵓ.
-- **One screen, one task.** ⵜⴰⵃⵡⴰⵊⵜ → ⵉⴳⵎⴰⴹⴻⵏ → ⴰⴼⵔⴰⵏ, ⵎⴰⵛⵛⵉ ⵎⴰⵛⵛⵉ ⵎⴰ ⵛ catalog ⵏ ⵢⴰⵍ ⵜⴰⵖⴰⵡⵙⴰ.
+- **One screen, one task.** ⵜⴰⵃⵡⴰⵊⵜ → ⵉⴳⵎⴰⴹⴻⵏ → ⴰⴼⵔⴰⵏ, ⵎⴰⵛⵛⵉ ⵎⴰ ⵛ catalog ⵏ ⵢⴰⵍ ⵜⴰⵖⴰⵡⵙⴰ.
 - **Progressive disclosure.** ⴰⴱⵔⵉⴷ ⴰⴼⵔⴰⵙⴰⵏ ⴷ ⴰⵎⴻⵏⵙⴰⵡ ⴷ ⵢⴻⵜⵜⴰⵔⴰⵏ; ⵢⴰⵍ ⵡⴰⵢⴻⵏ ⵏⵏⵉⴹⴻⵏ ⵢⴻⵍⴷⵉ ⴽⴰⵏ ⵙ ⵓⵙⵓⵜⵜⵔ (on demand).
 - **Layers, not uniformity.** User layer, integrator layer, implementer layer.
 - **Bureaucracy of addition.** ⵜⵉⵡⵓⵔⵉⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵉⵍⴰⵇ ⴰⴷ ⵢⴻⵜⵜⴰⵡⵉⵜ ⵜ ⵓⵙⴻⵇⴷⴰⵛ ⴰⵔ ⴰⵙⴻⵍⵎⴻⴹ (training).
